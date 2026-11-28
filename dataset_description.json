@@ -1,0 +1,32 @@
+{
+  "Name": "NIRS Transfusion data set",
+  "BIDSVersion": "1.10.0",
+  "Version": "1.0.0",
+  "DatasetType": "derivative",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Kiran Kumar Balegar V"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://doi.org/10.17632/68g278cx8t.1",
+      "DOI": "doi:10.17632/68g278cx8t.1"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1016/j.dib.2022.108824"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "Original authors / acquisition device",
+      "Description": "Regional oxygen saturation (rSO2) values computed by the NIRS oximeter, as published in the source spreadsheet."
+    },
+    {
+      "Name": "nemar-digestion-framework fNIRS intake round 2 (claude-fnirs-intake2)",
+      "Description": "Format conversion of the per-infant spreadsheet columns to SNIRF; values unchanged."
+    }
+  ],
+  "EthicsApprovals": [
+    "The study protocol, including parental consent, was approved by the human research ethics committee, Nepean Blue Mountain Local Health Committee (Approval number: Study 12/67 - HREC/12/NEPEAN/148)."
+  ]
+}

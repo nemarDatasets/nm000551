@@ -1,0 +1,5 @@
+1.0.0 2026-11-28
+  - Spreadsheet columns converted to SNIRF; values unchanged; missing samples stay NaN.
+  - Leading and trailing rows with no data for an infant are not copied.
+  - The 'Abdomen' sheet has its own time column; its values are placed on the 'Head' time base by exact time stamp (no interpolation); abdomen times absent from the Head sheet are not copied.
+  - Sheet 'CSOR' (a ratio derived from the two signals) is not converted.

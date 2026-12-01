@@ -1,11 +1,41 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Cerebral and splanchnic NIRS oxygenation around red blood cell transfusion in preterm infants",
+  "description": "This dataset contains cerebral and splanchnic regional oxygen saturation (rSO2) measured by near-infrared spectroscopy in 29 stable preterm infants around an elective red blood cell transfusion. Values were sampled at 1 Hz and are time-referenced to the transfusion. Data are provided as a BIDS-NIRS (SNIRF) conversion of the originally published spreadsheets, with values unchanged.",
+  "methods_description": "Cerebral (head) and splanchnic (abdomen) rSO2 were computed by a NIRS oximeter and recorded at 1 sample per second for each infant. The source spreadsheets were converted to SNIRF, with cerebral rSO2 as the StO2 data channel and splanchnic rSO2 as an auxiliary channel. Time zero marks the transfusion reference.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
   "authors": {
     "Kiran Kumar Balegar V": {
       "orcid": "0000-0003-3952-5536"
     }
   },
+  "keywords": [
+    {
+      "term": "near-infrared spectroscopy"
+    },
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "preterm infants"
+    },
+    {
+      "term": "red blood cell transfusion"
+    },
+    {
+      "term": "cerebral oxygenation"
+    },
+    {
+      "term": "splanchnic oxygenation"
+    },
+    {
+      "term": "Infant, Premature",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007234"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.17632/68g278cx8t.1",
@@ -28,46 +58,19 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "NIRS Transfusion data set",
-  "license": "CC-BY-4.0",
-  "dataset_type": "derivative",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
     "105 MB (30 files)"
   ],
   "formats": [
     ".json",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "description": "Cerebral and splanchnic regional oxygen saturation (rSO2) recorded by near-infrared spectroscopy in 29 stable preterm infants receiving an elective packed red blood cell transfusion, sampled at 1 Hz. This BIDS-NIRS conversion stores the published spreadsheet values as SNIRF files with the cerebral StO2 as the data channel and the splanchnic signal as an auxiliary channel. Time zero marks the transfusion reference.",
-  "methods_description": "Regional oxygen saturation values were computed by the NIRS oximeter and published in the source spreadsheet. Per-infant cerebral ('Head') and splanchnic ('Abdomen') sheets were converted to SNIRF without changing values. Abdomen samples were aligned to the Head time base by exact time stamp, and missing samples are kept as NaN. Device, wavelengths and optode positions are not stated by the source.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "near-infrared spectroscopy"
-    },
-    {
-      "term": "preterm infants"
-    },
-    {
-      "term": "red blood cell transfusion"
-    },
-    {
-      "term": "regional oxygen saturation"
-    },
-    {
-      "term": "splanchnic oxygenation"
-    },
-    {
-      "term": "cerebral oxygenation"
-    }
-  ],
-  "source_hash": "06040b9a72fc01fcc6e54d432d8c1bc4e233d86c5154f5f9f8882d61be81d093"
+  "source_hash": "c7f63edb2e3e97eb3d055c93b22ad77d79286f8fb439ef61385c8212e006d171"
 }

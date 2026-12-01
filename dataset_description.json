@@ -1,7 +1,7 @@
 {
-  "Name": "NIRS Transfusion data set",
+  "Name": "Cerebral and splanchnic NIRS oxygenation around red blood cell transfusion in preterm infants",
   "BIDSVersion": "1.10.0",
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
   "Authors": [

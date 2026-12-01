@@ -1,3 +1,8 @@
+1.0.1 2026-12-01
+  - Name in dataset_description.json (and README title) changed from the generic source label 'NIRS Transfusion data set' to a descriptive title naming the measurements and cohort; original Mendeley Data V1 citation (doi:10.17632/68g278cx8t.1) and data article (doi:10.1016/j.dib.2022.108824) preserved.
+  - No data file changed.
+  - Version in dataset_description.json set to 1.0.1 (was 1.0.0).
+
 1.0.0 2026-11-28
   - Spreadsheet columns converted to SNIRF; values unchanged; missing samples stay NaN.
   - Leading and trailing rows with no data for an infant are not copied.

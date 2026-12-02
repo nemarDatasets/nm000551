@@ -30,5 +30,6 @@
   "EthicsApprovals": [
     "The study protocol, including parental consent, was approved by the human research ethics committee, Nepean Blue Mountain Local Health Committee (Approval number: Study 12/67 - HREC/12/NEPEAN/148)."
   ],
-  "HowToAcknowledge": "Please cite the Mendeley Data v1 dataset (Balegar V, K. K., 'NIRS Transfusion data set', https://doi.org/10.17632/68g278cx8t.1, CC-BY-4.0) and the associated Data in Brief article (https://doi.org/10.1016/j.dib.2022.108824)."
+  "HowToAcknowledge": "Please cite the Mendeley Data v1 dataset (Balegar V, K. K., 'NIRS Transfusion data set', https://doi.org/10.17632/68g278cx8t.1, CC-BY-4.0) and the associated Data in Brief article (https://doi.org/10.1016/j.dib.2022.108824).",
+  "DatasetDOI": "10.82901/nemar.nm000551"
 }

@@ -1,7 +1,7 @@
 {
   "Name": "NIRS Transfusion data set",
   "BIDSVersion": "1.10.0",
-  "Version": "1.0.2",
+  "Version": "1.0.3",
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
   "Authors": [
@@ -14,6 +14,7 @@
     }
   ],
   "ReferencesAndLinks": [
+    "https://doi.org/10.17632/68g278cx8t.1",
     "https://doi.org/10.1016/j.dib.2022.108824"
   ],
   "GeneratedBy": [
@@ -28,5 +29,6 @@
   ],
   "EthicsApprovals": [
     "The study protocol, including parental consent, was approved by the human research ethics committee, Nepean Blue Mountain Local Health Committee (Approval number: Study 12/67 - HREC/12/NEPEAN/148)."
-  ]
+  ],
+  "HowToAcknowledge": "Please cite the Mendeley Data v1 dataset (Balegar V, K. K., 'NIRS Transfusion data set', https://doi.org/10.17632/68g278cx8t.1, CC-BY-4.0) and the associated Data in Brief article (https://doi.org/10.1016/j.dib.2022.108824)."
 }

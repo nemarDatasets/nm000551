@@ -1,3 +1,8 @@
+1.0.3 2026-12-02
+  - Added exact Mendeley Data v1 DOI 10.17632/68g278cx8t.1 alongside article DOI 10.1016/j.dib.2022.108824 in ReferencesAndLinks and HowToAcknowledge (keeping 10.17632/68g278cx8t.1 in SourceDatasets, title 'NIRS Transfusion data set', and CC-BY-4.0).
+  - Updated README header lines to list both DOIs cleanly and removed the stale note referring to an earlier title change. No data file changed.
+  - Version in dataset_description.json set to 1.0.3 (was 1.0.2).
+
 1.0.2 2026-12-01
   - Name in dataset_description.json (and README title) restored to the author deposit title 'NIRS Transfusion data set' per the 2026-12-01 review; the descriptive neonatal-transfusion wording is kept in the README body, and the exact Mendeley V1 dataset DOI 10.17632/68g278cx8t.1 is recorded in SourceDatasets alongside the article DOI in ReferencesAndLinks. CC-BY-4.0 preserved. No data file changed.
   - Version in dataset_description.json set to 1.0.2 (was 1.0.1).

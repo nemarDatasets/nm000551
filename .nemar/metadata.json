@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "NIRS Transfusion data set",
-  "description": "Cerebral and splanchnic regional oxygen saturation (rSO2) time series, sampled at 1 Hz, from 29 stable preterm infants receiving an elective packed red blood cell transfusion. Values were measured by a NIRS oximeter and converted to BIDS/SNIRF format from the source spreadsheet without changing them. Time zero marks the transfusion reference point.",
-  "methods_description": "Near-infrared spectroscopy oximetry recorded cerebral (head) and splanchnic (abdomen) rSO2 at one sample per second in each infant around an elective transfusion. The per-infant spreadsheet columns were converted to SNIRF, with cerebral rSO2 as the StO2 data channel and abdominal rSO2 as an auxiliary channel. Values are unchanged and missing samples remain NaN.",
+  "description": "This dataset contains near-infrared spectroscopy (NIRS) recordings of cerebral and splanchnic regional oxygen saturation (rSO2) in stable preterm infants receiving an elective packed red blood cell transfusion. It includes 29 infant recordings sampled at 1 Hz, converted to BIDS/SNIRF format from the original Mendeley Data spreadsheet with values unchanged. Cerebral rSO2 is stored as the data channel and abdominal (splanchnic) rSO2 as an auxiliary channel.",
+  "methods_description": "Regional oxygen saturation values were computed by the NIRS oximeter at 1 sample per second for the head and abdomen in preterm infants around an elective transfusion. The per-infant spreadsheet columns were converted to SNIRF with time shifted to the first data sample and a time_zero event marking the transfusion reference. The abdomen values were aligned to the head time base by exact timestamp, and missing samples were kept as NaN.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -13,7 +13,7 @@
   },
   "keywords": [
     {
-      "term": "fNIRS"
+      "term": "NIRS"
     },
     {
       "term": "near-infrared spectroscopy"
@@ -22,16 +22,16 @@
       "term": "preterm infants"
     },
     {
-      "term": "blood transfusion"
-    },
-    {
-      "term": "regional oxygen saturation"
+      "term": "red blood cell transfusion"
     },
     {
       "term": "cerebral oxygenation"
     },
     {
       "term": "splanchnic oxygenation"
+    },
+    {
+      "term": "regional oxygen saturation"
     }
   ],
   "related_identifiers": [
@@ -70,5 +70,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "3d729bb66ec27799364de927628d6b4760efe3e22940b4cf760f860b2539a9eb"
+  "source_hash": "79ae6667626d8bd1dd82c2cf52aadae4a2e3e244e7037db8c41eec9d2efadfdf"
 }
